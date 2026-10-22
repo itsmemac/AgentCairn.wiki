@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 - [FAQ](FAQ)
+- [Benchmark](Benchmark)
 - [Self-hosting](Self-hosting)
 - [Unraid](Unraid)
 - [Using it with Claude Code](Claude-Code)

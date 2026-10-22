@@ -7,6 +7,7 @@ Shared, persistent project memory for AI coding agents, on a server you own. Ano
 ## Pages
 
 - [FAQ](FAQ)
+- [Benchmark](Benchmark)
 - [Self-hosting](Self-hosting)
 - [Unraid](Unraid)
 - [Using it with Claude Code](Claude-Code)
